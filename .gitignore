@@ -1,0 +1,6 @@
+node_modules/
+data/captures.json
+data/*.ogg
+data/*.m4a
+.env
+telegram-inbox.md

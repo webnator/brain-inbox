@@ -1,0 +1,10 @@
+services:
+  brain-inbox:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    volumes:
+      - inbox-data:/app/data
+
+volumes:
+  inbox-data:
